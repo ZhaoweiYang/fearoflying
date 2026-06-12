@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In-Flight Panic Kit — SteadySkies</title>
+  <meta name="description" content="A guided in-flight panic kit that works fully offline: breathing, grounding, and reassurance for the moment you need it, in airplane mode.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="panic-kit">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">In-Flight Panic Kit</span>
+      <h1>For right now, in row 23</h1>
+      <p class="lede">Open this page once on Wi-Fi and it lives on your device — breathing, grounding, and straight answers, all working in airplane mode. No streaming, no account, no judgement.</p>
+      <p style="margin-top:1rem"><span class="offline-badge" id="offline-badge" data-state="pending">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        <span id="offline-badge-text">Checking offline status…</span></span>
+      </p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <!-- SOS flow -->
+      <div class="sos-hero" id="sos">
+        <div id="sos-home">
+          <h2>I'm panicking right now</h2>
+          <p>Four guided minutes. You only have to do the next one thing.</p>
+          <button class="btn btn--rose btn--lg" id="sos-start">Start — guide me through it</button>
+        </div>
+
+        <div class="sos-step" id="sos-step-1">
+          <span class="pill" style="background:rgba(255,255,255,0.15);color:#fff">Step 1 of 4 · Breathe</span>
+          <h2 style="margin-top:1rem">Lengthen the exhale</h2>
+          <p>Panic breathing is fast and shallow. We reverse it: the long exhale is a direct lever on your heart rate. Follow the circle for at least 4 rounds.</p>
+          <div id="sos-breath" style="background:rgba(255,255,255,0.07);border-radius:16px"></div>
+          <button class="btn btn--ghost" data-next="2" style="margin-top:1.2rem">Next: ground yourself →</button>
+        </div>
+
+        <div class="sos-step" id="sos-step-2" style="text-align:left">
+          <span class="pill" style="background:rgba(255,255,255,0.15);color:#fff">Step 2 of 4 · Ground</span>
+          <h2 style="margin-top:1rem;text-align:center">5 · 4 · 3 · 2 · 1</h2>
+          <p style="text-align:center">Panic lives in imagined futures. Senses live in the present. Find, slowly:</p>
+          <div class="grid" style="gap:0.7rem;max-width:480px;margin:0 auto">
+            <label class="bigchoice" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e8f1f8"><input type="checkbox" style="margin-top:5px"> <span><strong style="color:#fff">5 things you can see</strong><span class="sub" style="color:#b9cede">the seat fabric weave, a wing light, someone's shoe…</span></span></label>
+            <label class="bigchoice" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e8f1f8"><input type="checkbox" style="margin-top:5px"> <span><strong style="color:#fff">4 things you can touch</strong><span class="sub" style="color:#b9cede">armrest, seatbelt buckle, your sleeve, the cool window</span></span></label>
+            <label class="bigchoice" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e8f1f8"><input type="checkbox" style="margin-top:5px"> <span><strong style="color:#fff">3 things you can hear</strong><span class="sub" style="color:#b9cede">engine hum, air vents, a conversation</span></span></label>
+            <label class="bigchoice" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e8f1f8"><input type="checkbox" style="margin-top:5px"> <span><strong style="color:#fff">2 things you can smell</strong><span class="sub" style="color:#b9cede">coffee, cabin air — or just take 2 slow sniffs</span></span></label>
+            <label class="bigchoice" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e8f1f8"><input type="checkbox" style="margin-top:5px"> <span><strong style="color:#fff">1 thing you can taste</strong><span class="sub" style="color:#b9cede">gum, water, or just notice your mouth</span></span></label>
+          </div>
+          <div style="text-align:center"><button class="btn btn--ghost" data-next="3" style="margin-top:1.2rem">Next: the facts →</button></div>
+        </div>
+
+        <div class="sos-step" id="sos-step-3" style="text-align:left">
+          <span class="pill" style="background:rgba(255,255,255,0.15);color:#fff">Step 3 of 4 · Reframe</span>
+          <h2 style="margin-top:1rem;text-align:center">Read these slowly. They're all true.</h2>
+          <div class="grid" style="gap:0.7rem;max-width:560px;margin:0 auto">
+            <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2)"><p style="margin:0;color:#e8f1f8"><strong style="color:#fff">A panic attack cannot hurt you.</strong> It cannot stop your heart, make you faint at altitude (panic raises blood pressure; fainting needs it to drop), or make you "lose your mind". It peaks in minutes and always passes.</p></div>
+            <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2)"><p style="margin:0;color:#e8f1f8"><strong style="color:#fff">The plane is fine.</strong> Nothing about how you feel changes anything about how the aircraft is flying. The bumps, noises, and sensations all have boring explanations — you've read them.</p></div>
+            <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2)"><p style="margin:0;color:#e8f1f8"><strong style="color:#fff">You don't have to fight the wave.</strong> Goal is not "stop the panic" — it's "let it pass through while I breathe slow". Resistance feeds it; permission drains it.</p></div>
+            <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2)"><p style="margin:0;color:#e8f1f8"><strong style="color:#fff">Help is one button away.</strong> Crew are trained for exactly this and see it weekly. Pressing the call button for water and a kind word is a strong move, not a weak one.</p></div>
+          </div>
+          <div style="text-align:center"><button class="btn btn--ghost" data-next="4" style="margin-top:1.2rem">Next: release the body →</button></div>
+        </div>
+
+        <div class="sos-step" id="sos-step-4" style="text-align:left">
+          <span class="pill" style="background:rgba(255,255,255,0.15);color:#fff">Step 4 of 4 · Release</span>
+          <h2 style="margin-top:1rem;text-align:center">Unclench, top to bottom</h2>
+          <p style="text-align:center">Your body is braced for an impact that isn't coming. Give each area 10 seconds: tense it gently, then let it drop.</p>
+          <div style="max-width:480px;margin:0 auto;color:#e8f1f8">
+            <p style="margin-bottom:0.5rem">① Jaw &amp; forehead — unclench teeth, drop shoulders away from ears</p>
+            <p style="margin-bottom:0.5rem">② Hands — release the armrest grip, palms open on thighs</p>
+            <p style="margin-bottom:0.5rem">③ Stomach — let it be soft; one slow breath into the belly</p>
+            <p style="margin-bottom:0.5rem">④ Legs &amp; feet — feet flat on the floor, feel the steady cabin floor hold you</p>
+          </div>
+          <div style="text-align:center;margin-top:1.4rem">
+            <button class="btn btn--teal btn--lg" id="sos-done">I'm steadier now</button>
+            <button class="btn btn--ghost" id="sos-again" style="margin-left:0.6rem">Run it again</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick cards -->
+      <h2 style="margin-top:3rem">Or jump straight to what's bothering you</h2>
+      <div class="grid grid--2" style="margin-top:1.2rem">
+        <details class="accordion">
+          <summary>We just hit turbulence</summary>
+          <div class="accordion__body">
+            <p>Bumps are texture in the air — potholes, not cliffs. The aircraft is certified for stresses far beyond any chop you'll ever ride, and the "drops" that feel like metres measure as centimetres-to-feet. Belt on = the entire actual risk handled.</p>
+            <p>Watch the crew: pouring coffee means nothing's happening. Then breathe — in 4, out 8 — and if you want the full story, it's in your <a href="turbulence.html">turbulence explainer</a> (cached offline).</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>The plane made a strange noise</summary>
+          <div class="accordion__body">
+            <p>Almost certainly: flaps (whirring), landing gear (thunk/rumble), hydraulic pumps (barking dog on A320s), power transfer (momentary dim), or a routine chime. The full decoder is in <a href="sounds.html">Sounds &amp; Sensations</a> — also cached offline.</p>
+            <p>Useful rule: if the crew didn't react, it wasn't a thing.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>I feel trapped in here</summary>
+          <div class="accordion__body">
+            <p>The "can't get out" alarm is claustrophobia talking, and it responds to space-making moves: seat back one click, air vent on and aimed at your face, eyes up from the seatback to the cabin ceiling line, cold water on the wrists.</p>
+            <p>When the belt sign is off, stand and walk to the galley — the cabin is a room with a corridor, not a box. The feeling is loud but it is a feeling, and feelings crest and fall.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>My heart is racing — is this a heart attack?</summary>
+          <div class="accordion__body">
+            <p>A racing heart with tingling hands, dizziness, and doom-feelings during a stressful moment is the signature of adrenaline, not a cardiac event. Panic raises blood pressure (fainting needs the opposite). Your heart is allowed to beat fast — it does the same in a spin class.</p>
+            <p>Do: long exhales (in 4, out 8) for two minutes; the heart follows the breath. And the crew has oxygen, training, and a radio link to ground physicians if you ever genuinely need help — you are not unreachable up here.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>We've been circling / the engines changed sound</summary>
+          <div class="accordion__body">
+            <p>Holding patterns are air-traffic queueing — the airport is busy, you're in line, fuel for this is planned before takeoff. Engine note changes are throttle adjustments, like a car on hills; quieter engines on descent are idle power, which is normal and planned.</p>
+            <p>A go-around (sudden power and climb during landing) is the crew choosing a perfect approach over an acceptable one — it's a practised manoeuvre that exists because standards are high.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>I want to tell the crew but I'm embarrassed</summary>
+          <div class="accordion__body">
+            <p>Crews meet nervous flyers on nearly every flight — you would not be the story of their day, you'd be Tuesday. A quiet "I'm a nervous flyer, just letting you know" gets you checked on, gets you water, and removes the exhausting job of hiding it.</p>
+            <p>If words are hard: show them this page.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="callout callout--info no-print" style="margin-top:2rem">
+        <strong>Before your flight:</strong> open this page (and the <a href="sounds.html">sounds guide</a> + <a href="turbulence.html">turbulence explainer</a>) once on Wi-Fi. Your browser keeps them available offline. Add SteadySkies to your home screen for one-tap access at altitude.
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/breathing.js" defer></script>
+<script src="js/panic-kit.js" defer></script>
+</body>
+</html>

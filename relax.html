@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calm Sounds &amp; Meditation — SteadySkies</title>
+  <meta name="description" content="White, pink, and brown noise generated on your device, a cabin-hum preset, breathing pacers, and guided meditations written for flying.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="relax">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Calm Sounds &amp; Meditation</span>
+      <h1>An ambience for every altitude</h1>
+      <p class="lede">Noise that masks the cabin's surprises, breathing that slows the heart, and meditations written specifically for flying. Everything is synthesized on your device — no streaming, no downloads, works in airplane mode.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <!-- Noise mixer -->
+      <div class="card" style="padding:1.8rem">
+        <h2>The noise mixer</h2>
+        <p class="muted">Layer them like blankets. "Cabin hum" is many flyers' favourite — a steady engine-like rumble that makes real cabin sounds feel familiar instead of sudden.</p>
+        <div id="mixer"></div>
+        <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.2rem">
+          <button class="btn btn--ghost" id="mix-stop">Stop all</button>
+          <span class="small muted" style="align-self:center" id="mix-note"></span>
+        </div>
+      </div>
+
+      <!-- Breathing -->
+      <div class="card" style="padding:1.8rem;margin-top:2rem">
+        <h2>Breathing pacer</h2>
+        <p class="muted">The long exhale is a direct line to your calming system. Pick a pattern and follow the circle — 3 minutes is a real dose.</p>
+        <div id="breath-mount"></div>
+      </div>
+
+      <!-- Meditations -->
+      <div style="margin-top:2rem">
+        <h2>Guided meditations, written for flying</h2>
+        <p class="muted">Timed scripts that walk you through — read each line as it lights up, at the pace of a calm voice. Pair with the cabin hum above.</p>
+        <div class="tabs" id="med-tabs"></div>
+        <div class="card" style="padding:1.8rem">
+          <div class="kicker-row">
+            <h3 id="med-title" style="margin:0"></h3>
+            <span class="small muted" id="med-time"></span>
+          </div>
+          <div class="progress" style="margin-bottom:1.2rem"><span id="med-progress" style="width:0%"></span></div>
+          <div id="med-script"></div>
+          <div style="display:flex;gap:0.8rem;margin-top:1.4rem">
+            <button class="btn btn--primary" id="med-toggle">Begin</button>
+            <button class="btn btn--ghost" id="med-reset">Restart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/audio.js" defer></script>
+<script src="js/breathing.js" defer></script>
+<script src="js/relax.js" defer></script>
+</body>
+</html>

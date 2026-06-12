@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Calm Plan — SteadySkies</title>
+  <meta name="description" content="Enter your flight number and get a personal, phase-by-phase calm plan: what you'll hear and feel from boarding to landing, and exactly what to do about it.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="flight-plan">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Flight Calm Plan</span>
+      <h1>A reassurance plan for <em>your</em> flight</h1>
+      <p class="lede">Anxiety hates surprises. Tell us your flight and we'll script the whole journey for you — every sound, every sensation, every "is that normal?" (yes, it is) — with the right calming tool queued up at each phase.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <form class="card no-print" id="plan-form" style="padding:1.8rem">
+        <div class="grid grid--2">
+          <div class="field">
+            <label for="pf-number">Flight number</label>
+            <input type="text" id="pf-number" placeholder="e.g. BA117, UA904, MU588" autocomplete="off" required>
+            <div class="hint">The airline code + digits on your booking. We use it to personalize your plan.</div>
+          </div>
+          <div class="field">
+            <label for="pf-date">Flight date</label>
+            <input type="date" id="pf-date">
+          </div>
+        </div>
+        <div class="grid grid--2">
+          <div class="field">
+            <label for="pf-length">Flight length</label>
+            <select id="pf-length">
+              <option value="short">Short (under 3 hours)</option>
+              <option value="medium" selected>Medium (3–6 hours)</option>
+              <option value="long">Long haul (6+ hours)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pf-seat">Seat situation</label>
+            <select id="pf-seat">
+              <option value="unbooked" selected>Haven't picked a seat yet</option>
+              <option value="window">Window seat</option>
+              <option value="aisle">Aisle seat</option>
+              <option value="middle">Middle seat</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <span style="display:block;font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Right now, flying makes you feel…</span>
+          <div class="choice-row">
+            <input type="radio" name="pf-level" id="pf-level1" value="uneasy" checked><label for="pf-level1">Uneasy but managing</label>
+            <input type="radio" name="pf-level" id="pf-level2" value="anxious"><label for="pf-level2">Properly anxious</label>
+            <input type="radio" name="pf-level" id="pf-level3" value="dread"><label for="pf-level3">Dread for weeks before</label>
+          </div>
+        </div>
+        <button class="btn btn--primary btn--lg" type="submit">Build my calm plan</button>
+        <span class="small muted" style="margin-left:0.8rem" id="pf-quiz-note"></span>
+      </form>
+
+      <div id="plan-output" class="hidden" style="margin-top:2.5rem"></div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/flight-plan.js" defer></script>
+</body>
+</html>

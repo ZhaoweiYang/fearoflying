@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbulence Outlook &amp; Calm Explainer — SteadySkies</title>
+  <meta name="description" content="A plain-English turbulence outlook for your route, plus the explainer that retires the fear for good: turbulence is uncomfortable, not dangerous.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="turbulence">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Turbulence Outlook + Calm Explainer</span>
+      <h1>Bumps you expect are bumps that bore you</h1>
+      <p class="lede">Get an outlook for your route, then read the two-minute explainer that has retired more flying fear than any other page on this site. Spoiler: turbulence is a comfort problem, not a safety problem.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <form class="card" id="tb-form" style="padding:1.8rem">
+        <div class="grid grid--2">
+          <div class="field">
+            <label for="tb-from">From</label>
+            <input type="text" id="tb-from" placeholder="City or airport — e.g. London or LHR" required>
+          </div>
+          <div class="field">
+            <label for="tb-to">To</label>
+            <input type="text" id="tb-to" placeholder="e.g. New York or JFK" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="tb-month">Month of travel</label>
+          <select id="tb-month"></select>
+        </div>
+        <button class="btn btn--primary" type="submit">Get my outlook</button>
+      </form>
+
+      <div id="tb-output" class="hidden" style="margin-top:2rem"></div>
+
+      <div class="callout callout--warn" style="margin-top:1.5rem">
+        <strong>Honesty first:</strong> this outlook is an illustrative model based on typical seasonal patterns, not live weather — the live aviation-weather feed is on our roadmap. The part that actually calms you (below) is true in every season, on every route.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container--narrow">
+      <span class="eyebrow">The Calm Explainer</span>
+      <h2>Six facts that retire the fear</h2>
+
+      <div class="grid" style="margin-top:1.5rem">
+        <div class="card">
+          <h3>1 · Turbulence is potholes, not cliffs</h3>
+          <p class="muted" style="margin:0">Air is a fluid with texture — like a road with rough patches. The aircraft never "falls": it rides over uneven air while moving forward at ~850 km/h. Those stomach-lurching "drops" measure as a few feet, occasionally a few metres. Your inner ear is a drama queen; the altimeter isn't.</p>
+        </div>
+        <div class="card">
+          <h3>2 · The wing is bored, not struggling</h3>
+          <p class="muted" style="margin:0">Modern wings are certified to flex roughly 1.5× the worst load ever expected in service — in tests they bend to angles that look absurd before anything complains. The flexing you see in chop is the design working, like a tree in wind. Stiff would be worse; flexible is strong.</p>
+        </div>
+        <div class="card">
+          <h3>3 · No modern jet has been brought down by turbulence alone</h3>
+          <p class="muted" style="margin:0">In the entire modern jet era, turbulence by itself has not caused a crash of a commercial jet airliner. The genuine (and small) risk is injury to people not wearing seatbelts. Which means the entire real danger of turbulence is solved by a strap you're already wearing.</p>
+        </div>
+        <div class="card">
+          <h3>4 · Pilots aren't fighting it — they're optimizing comfort</h3>
+          <p class="muted" style="margin:0">When it gets bumpy, pilots aren't wrestling the controls; they request a different altitude where other crews report smoother air, slow slightly to the aircraft's turbulence-penetration speed, and switch the sign on. It's ride quality management — the aviation equivalent of changing lanes.</p>
+        </div>
+        <div class="card">
+          <h3>5 · "Severe" almost never means what you felt</h3>
+          <p class="muted" style="margin:0">What passengers call severe, pilots usually log as light-to-moderate. True severe turbulence is rare (most pilots see it a handful of times in a career) and even then the aircraft remains controllable and intact — it's built with margins far beyond it.</p>
+        </div>
+        <div class="card">
+          <h3>6 · The crew's behaviour is your instrument</h3>
+          <p class="muted" style="margin:0">Want a perfect turbulence severity gauge? Watch the flight attendants. Pouring coffee = nothing. Seated with belts = bumpy office day. Their calm isn't acting — it's thousands of hours of evidence that chop is weather, not danger.</p>
+        </div>
+      </div>
+
+      <h2 style="margin-top:3rem">The bump translator</h2>
+      <p class="muted">What you feel vs. what's actually happening:</p>
+      <table class="clean">
+        <thead><tr><th>What you feel</th><th>What it is</th><th>What pilots are thinking</th></tr></thead>
+        <tbody>
+          <tr><td>Ripples, like a boat wake</td><td>Light chop — textured air</td><td>Nothing. Literally not a topic.</td></tr>
+          <tr><td>Drinks wobble, seatbelt sign on</td><td>Light turbulence</td><td>"Let's find smoother air for comfort."</td></tr>
+          <tr><td>Stomach dip, items shift</td><td>Moderate — feels huge, alt. changes of a few metres</td><td>"Crew, take your seats. Requesting FL380."</td></tr>
+          <tr><td>That one big jolt</td><td>A single strong eddy — over in a second</td><td>"Everyone belted? Good."</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout callout--good" style="margin-top:2rem">
+        <strong>In the moment:</strong> belt on, feet flat on the floor, long exhale (in 4, out 8), eyes on the horizon or a fixed point, and narrate it: "This is texture, not trouble. The plane is built for 10× this." Then open the <a href="panic-kit.html">Panic Kit</a> if you want company.
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/turbulence.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilot &amp; Therapist Q&amp;A — SteadySkies</title>
+  <meta name="description" content="Questions from nervous flyers answered by an airline captain and a clinical psychologist — turbulence, engine failures, panic attacks, and more.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="experts">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Pilot &amp; Therapist Q&amp;A</span>
+      <h1>Ask the two people who actually know</h1>
+      <p class="lede">Half of flying fear is an aviation question; the other half is an anxiety question. So we put a captain and a clinical psychologist in the same room. Real questions from the community, answered without jargon or judgement.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <div class="grid grid--2" style="margin-bottom:2rem">
+        <div class="card" style="display:flex;gap:1rem;align-items:center">
+          <span class="avatar" style="background:var(--brand);width:52px;height:52px;font-size:1.1rem">CM</span>
+          <div>
+            <h3 style="margin:0">Capt. Chris Maddox</h3>
+            <p class="small muted" style="margin:0">A350 captain · 14,000 flight hours · fearful-flyer course instructor</p>
+          </div>
+        </div>
+        <div class="card" style="display:flex;gap:1rem;align-items:center">
+          <span class="avatar" style="background:var(--teal);width:52px;height:52px;font-size:1.1rem">AS</span>
+          <div>
+            <h3 style="margin:0">Dr. Amara Sun</h3>
+            <p class="small muted" style="margin:0">Clinical psychologist · specialist in panic &amp; phobias (CBT/exposure)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs" id="exp-tabs">
+        <button class="is-active" data-who="all">All questions</button>
+        <button data-who="pilot">Ask the pilot</button>
+        <button data-who="therapist">Ask the therapist</button>
+      </div>
+
+      <div id="exp-list"></div>
+
+      <div class="card" style="margin-top:2.5rem;padding:1.8rem">
+        <h2>Ask your own question</h2>
+        <p class="muted">We answer a batch every month in the newsletter and the best ones join this page (anonymously).</p>
+        <form id="exp-form">
+          <div class="field">
+            <label for="exp-q">Your question</label>
+            <textarea id="exp-q" placeholder="No question is too small or too 'silly' — the ones you're embarrassed to ask are the ones everyone has." required></textarea>
+          </div>
+          <div class="field">
+            <span style="display:block;font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Who should answer?</span>
+            <div class="choice-row">
+              <input type="radio" name="exp-who" id="exp-who-p" value="pilot" checked><label for="exp-who-p">The pilot</label>
+              <input type="radio" name="exp-who" id="exp-who-t" value="therapist"><label for="exp-who-t">The therapist</label>
+              <input type="radio" name="exp-who" id="exp-who-b" value="both"><label for="exp-who-b">Both</label>
+            </div>
+          </div>
+          <button class="btn btn--primary" type="submit">Submit question</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/experts.js" defer></script>
+</body>
+</html>

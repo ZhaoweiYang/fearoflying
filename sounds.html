@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sounds &amp; Sensations Explainer — SteadySkies</title>
+  <meta name="description" content="Every airplane ding, thunk, whirr, and stomach-drop decoded by flight phase — what you noticed, what it actually is, and why it's normal.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="sounds">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Sounds &amp; Sensations Explainer</span>
+      <h1>"What was that?"<br>It was normal. Here's why.</h1>
+      <p class="lede">A nervous brain treats every unexplained noise as evidence. This page deletes "unexplained". Search any sound, bump, or feeling — or browse the whole flight in order. Cached offline, so it works mid-flight.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="card no-print" style="margin-bottom:1.6rem">
+        <div class="field" style="margin-bottom:0.9rem">
+          <label for="snd-search">Search</label>
+          <input type="text" id="snd-search" placeholder='Try "ding", "drop", "dog", "engine quiet"…' autocomplete="off">
+        </div>
+        <div class="tabs" id="snd-phases" style="margin-bottom:0"></div>
+      </div>
+      <p class="small muted" id="snd-count"></p>
+      <div class="grid grid--2" id="snd-list"></div>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/sounds.js" defer></script>
+</body>
+</html>

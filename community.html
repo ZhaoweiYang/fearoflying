@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community — SteadySkies</title>
+  <meta name="description" content="Stories, milestones, and mutual support from people working on their fear of flying — you are very far from alone.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="community">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Community</span>
+      <h1>Everyone here knows the row-23 feeling</h1>
+      <p class="lede">Roughly one in three people feels what you feel about flying — they're just quiet about it on the plane. Here they're not quiet. Read the milestones, borrow the tips, and when you land one of your own: tell us.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <div class="card no-print" style="padding:1.6rem;margin-bottom:2rem">
+        <h3 style="margin-bottom:0.8rem">Share a story or milestone</h3>
+        <form id="post-form">
+          <div class="grid grid--2">
+            <div class="field">
+              <label for="post-name">Name (or initials)</label>
+              <input type="text" id="post-name" maxlength="24" placeholder="e.g. Sam K.">
+            </div>
+            <div class="field">
+              <label for="post-tag">Tag</label>
+              <select id="post-tag">
+                <option>Milestone</option>
+                <option>First flight back</option>
+                <option>Turbulence win</option>
+                <option>Tip that worked</option>
+                <option>Need encouragement</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="post-body">Your story</label>
+            <textarea id="post-body" maxlength="800" placeholder="What happened? What helped? What would you tell someone a step behind you?" required></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Post to the wall</button>
+          <span class="small muted" style="margin-left:0.7rem">Beta note: posts are saved on your device while community accounts are in the works.</span>
+        </form>
+      </div>
+
+      <div class="kicker-row">
+        <h2 style="margin:0">The milestone wall</h2>
+        <span class="small muted" id="post-count"></span>
+      </div>
+      <div class="grid" id="post-list"></div>
+
+      <div class="card" style="margin-top:2.5rem;background:var(--sand)">
+        <h3>Coming next for the community</h3>
+        <div class="grid grid--3" style="margin-top:1rem">
+          <div><strong>Flight buddies</strong><p class="small muted" style="margin:0.3rem 0 0">Match with someone on your route or date — fear shrinks when it's shared with a person in the next seat (or the next time zone).</p></div>
+          <div><strong>Group milestones</strong><p class="small muted" style="margin:0.3rem 0 0">Monthly "graduation flights" where a group books the same short hop, with a pilot in the group chat.</p></div>
+          <div><strong>Live expert AMAs</strong><p class="small muted" style="margin:0.3rem 0 0">Monthly sessions with Capt. Maddox and Dr. Sun — the Q&amp;A page is built from these.</p></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/community.js" defer></script>
+</body>
+</html>

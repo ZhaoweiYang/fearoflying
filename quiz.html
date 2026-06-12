@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fear-Type Test — SteadySkies</title>
+  <meta name="description" content="A 3-minute test that identifies your fear-of-flying type — control, danger, confinement, or panic-about-panic — with a personalized report and plan.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="quiz">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Fear-Type Test</span>
+      <h1>What kind of fearful flyer are you?</h1>
+      <p class="lede">"Fear of flying" is really four different fears wearing the same seatbelt. Twelve honest questions, three minutes, and you'll know which one is yours — and what actually helps it.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container--narrow">
+
+      <!-- Quiz -->
+      <div id="quiz-area">
+        <div class="kicker-row">
+          <span class="pill">No sign-up · results stay on your device</span>
+          <span class="small muted" id="quiz-progress-label">0 of 12 answered</span>
+        </div>
+        <div class="progress" style="margin-bottom:2rem"><span id="quiz-progress" style="width:0%"></span></div>
+        <form id="quiz-form"></form>
+        <div style="margin-top:2rem;display:flex;gap:0.8rem;flex-wrap:wrap">
+          <button class="btn btn--primary btn--lg" id="quiz-submit">See my report</button>
+          <span class="small muted" id="quiz-warning" style="align-self:center"></span>
+        </div>
+      </div>
+
+      <!-- Report -->
+      <div id="report-area" class="hidden">
+        <div class="card" style="padding:2rem">
+          <span class="eyebrow">Your report</span>
+          <h2 id="report-title"></h2>
+          <p class="lede" id="report-headline"></p>
+          <div id="report-scores" style="margin:1.8rem 0"></div>
+          <div class="callout callout--info" id="report-summary"></div>
+          <h3 style="margin-top:2rem">Your plan, in order</h3>
+          <ol id="report-plan" style="color:var(--ink-soft);padding-left:1.2rem;display:grid;gap:0.5rem"></ol>
+          <div id="report-links" style="display:flex;gap:0.7rem;flex-wrap:wrap;margin-top:1.5rem"></div>
+        </div>
+        <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.5rem" class="no-print">
+          <button class="btn btn--ghost" id="report-copy">Copy my report</button>
+          <button class="btn btn--ghost" id="report-retake">Retake the test</button>
+        </div>
+        <p class="small muted" style="margin-top:1.5rem">This is a self-reflection tool, not a clinical assessment. High scores across the board, or anxiety that disrupts daily life, are good reasons to talk to a professional — it helps, and it's normal to ask.</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/quiz.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exposure &amp; VR Training — SteadySkies</title>
+  <meta name="description" content="Graded exposure training for fear of flying: a 10-rung ladder, a simulated cabin soundscape with adjustable turbulence, and VR sessions coming soon.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f6fb2">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="exposure">
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container--narrow">
+      <span class="eyebrow">Exposure &amp; VR Training</span>
+      <h1>Face it in doses small enough to win</h1>
+      <p class="lede">Exposure is the most evidence-backed treatment for phobias — not by forcing courage, but by letting your nervous system discover, rep after safe rep, that the alarm is false. Climb the ladder at your pace. The only rule: stay on a rung until the wave drops by about half.</p>
+    </div>
+  </section>
+
+  <!-- Cabin simulator -->
+  <section class="section--tight">
+    <div class="container--narrow">
+      <div class="card" style="padding:1.8rem" id="sim-card">
+        <span class="eyebrow">The Cabin Simulator</span>
+        <h2>Synthesized cabin sound, with turbulence on a dial</h2>
+        <p class="muted">Generated on your device (nothing streams, works offline). Put it on, close your eyes, and practise your long exhale while the cabin hums — then add some chop when you're ready.</p>
+        <div class="mix-row">
+          <label for="sim-vol">Cabin hum</label>
+          <input type="range" id="sim-vol" min="0" max="100" value="45">
+        </div>
+        <div class="field" style="margin-top:1rem">
+          <span style="display:block;font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Turbulence level</span>
+          <div class="choice-row">
+            <input type="radio" name="sim-turb" id="turb0" value="0" checked><label for="turb0">Smooth</label>
+            <input type="radio" name="sim-turb" id="turb1" value="1"><label for="turb1">Ripples</label>
+            <input type="radio" name="sim-turb" id="turb2" value="2"><label for="turb2">Light chop</label>
+            <input type="radio" name="sim-turb" id="turb3" value="3"><label for="turb3">Seatbelt-sign day</label>
+          </div>
+        </div>
+        <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1rem">
+          <button class="btn btn--primary" id="sim-toggle">Start the cabin</button>
+          <a class="btn btn--ghost" href="relax.html">Add breathing pacer →</a>
+        </div>
+        <p class="small muted" id="sim-note" style="margin-top:0.8rem"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ladder -->
+  <section class="section--tight">
+    <div class="container--narrow">
+      <div class="kicker-row">
+        <h2 style="margin:0">The Exposure Ladder</h2>
+        <span class="small muted" id="ladder-progress"></span>
+      </div>
+      <p class="muted">Rate your anxiety 0–10 before and after each rung. Watching that second number drop is the treatment — collect those drops like trophies.</p>
+      <div class="grid" id="ladder"></div>
+
+      <div class="card" style="margin-top:2rem" id="suds-log-card">
+        <h3>Your session log</h3>
+        <p class="small muted" id="suds-empty">No sessions yet. Finish a rung above and your before/after ratings will appear here.</p>
+        <div id="suds-log"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VR -->
+  <section class="section--tight">
+    <div class="container--narrow">
+      <div class="card" style="background:linear-gradient(135deg,#10283f,#235082);border:0;color:#e8f1f8;padding:2.2rem">
+        <span class="pill" style="background:rgba(255,255,255,0.15);color:#fff">Coming soon</span>
+        <h2 style="color:#fff;margin-top:0.8rem">SteadySkies VR — the middle rungs, in a headset</h2>
+        <p style="color:#c4d7e8;max-width:60ch">Boarding, door-close, takeoff, and turbulence scenarios in photoreal VR for Quest — the proven middle ground between sofa and runway, used in clinical exposure programs. Your ladder progress will sync, and your breathing pacer rides along on the headset.</p>
+        <button class="btn" style="background:#fff;color:var(--brand-deep)" id="vr-waitlist">Join the VR waitlist</button>
+        <span class="small" style="margin-left:0.8rem;color:#9db8cf" id="vr-note"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/audio.js" defer></script>
+<script src="js/exposure.js" defer></script>
+</body>
+</html>
